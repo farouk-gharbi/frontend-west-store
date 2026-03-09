@@ -9,7 +9,7 @@ const UsersList = () => {
 
   useEffect(()=>{
     dispatch(getAllUsers())
-  },[])
+  },[dispatch])
 
   const users = useSelector(state => state.UserReducer.users)
   

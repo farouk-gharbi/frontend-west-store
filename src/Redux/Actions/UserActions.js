@@ -1,5 +1,5 @@
 import { CURRENTUSER,  FAIL, LOGIN, LOGOUT, REGISTER, GETALLUSERS } from "../ActionsTypes/UserTypes"
-import { GETONEUSER, UPDATEUSER } from "../ActionsTypes/UserTypes"
+import { GETONEUSER } from "../ActionsTypes/UserTypes"
 import axios from 'axios'
 import { handleError } from "./ErrorActions"
 
@@ -140,7 +140,7 @@ export const GetOneUser=(id)=>async(dispatch)=>{
 export const UpdateUser=(id, newUser, navigate)=>async(dispatch)=>{
     try {
         
-        const res = await axios.put(`${API_URL}/api/user/UpdateUser/${id}`,  newUser)
+         await axios.put(`${API_URL}/api/user/UpdateUser/${id}`,  newUser)
             dispatch(getAllUsers())
         navigate('/UserList')
     } catch (error) {

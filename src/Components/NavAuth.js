@@ -27,7 +27,7 @@ const NavAuth = () => {
                 <Nav.Link as={Link} to='/Profil' >Profil</Nav.Link>
                 
                 {
-                  user.role == "admin" &&
+                  user.role === "admin" &&
 
                   <>
                    <Nav.Link as={Link} to='/UserList' >Get Users</Nav.Link>                

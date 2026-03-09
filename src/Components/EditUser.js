@@ -13,7 +13,7 @@ const EditUser = () => {
 
   useEffect(() => {
      dispatch(GetOneUser(id))
-  }, [])
+  }, [dispatch , id])
 
   const edituser = useSelector((state) => state.UserReducer.edituser)
 

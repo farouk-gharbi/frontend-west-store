@@ -2,7 +2,7 @@ import { useState } from 'react';
 import Card from 'react-bootstrap/Card';
 import { Button } from 'react-bootstrap';
 import Modal from 'react-bootstrap/Modal';
-import { Link, useNavigate } from 'react-router-dom';
+import {  useNavigate } from 'react-router-dom';
 import { useDispatch } from 'react-redux';
 import { commandDelete, acceptCommande } from '../Redux/Actions/Commande';
 
@@ -79,7 +79,7 @@ const CardCommande = ({ el }) => {
         </Modal.Footer>
       </Modal>
     </div>
-  );
-};
+  )
+}
 
 export default CardCommande;

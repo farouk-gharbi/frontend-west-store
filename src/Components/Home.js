@@ -110,7 +110,7 @@ const Home = () => {
     </a>
 
     <a
-      href=""
+      href="https://github.com/farouk-gharbi"
       target="_blank"
       rel="noopener noreferrer"
     >

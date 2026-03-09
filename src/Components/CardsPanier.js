@@ -85,13 +85,9 @@ const CardsPanier = ({ item }) => {
           <Button
             variant="danger"
             style={{ flex: 1 }}
-            onClick={() => setShowModal(true)}
-          >
+            onClick={() => setShowModal(true)}>
             Remove
           </Button>
-
-          
-         
         </div>
       </div>
 
@@ -99,8 +95,7 @@ const CardsPanier = ({ item }) => {
       <Modal
         show={showModal}
         onHide={() => setShowModal(false)}
-        centered
-      >
+        centered>
         <Modal.Header
           closeButton
           style={{
@@ -108,8 +103,7 @@ const CardsPanier = ({ item }) => {
               'linear-gradient(90deg, #5b6be6, #7c5ac1)',
             color: 'white',
             border: 'none'
-          }}
-        >
+          }}>
           <Modal.Title>
             Remove from cart
           </Modal.Title>

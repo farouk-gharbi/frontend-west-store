@@ -12,7 +12,7 @@ const EditProduct = () => {
 
     useEffect(() => {
       dispatch(GetOneProduct(id))
-    }, [])
+    }, [dispatch, id])
 
   const editproduct = useSelector((state) => state.ProductReducer.editproduct)
 
@@ -32,8 +32,6 @@ const EditProduct = () => {
   , [editproduct])
  
   return (
-    
-       
         
    <Form className='form'>
          <Form.Group className="mb-3">

@@ -12,7 +12,7 @@ const ListCommande = () => {
 
   useEffect(()=>{
     dispatch(getallcommande())
-  },[])
+  },[dispatch])
 
   const commendes = useSelector(state => state.CommandeReducer.commendes)
   
